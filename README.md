@@ -10,8 +10,11 @@ A content-based recommendation system is developed to suggest similar movies bas
 
 - Source: Kaggle
 - Dataset: netflix_movies_detailed_up_to_2025.csv
+- Dataset Publisher: Bhargav Chirumamilla
 - Total Records: 16,000
 - Period: 2010-2025
+- License: Apache 2.0
+- Dataset Link: https://www.kaggle.com/datasets/bhargavchirumamilla/netflix-movies-and-tv-shows-till-2025
 
 ## Project Objectives
 
